@@ -1,0 +1,7 @@
+year,status_code,special_education_status,sex,professor_count,source_id,source_query
+2023,0,No,Female,14100,BR_CENSUS_2023,25
+2023,0,No,Male,26723,BR_CENSUS_2023,25
+2023,1,Yes (special education),Female,89,BR_CENSUS_2023,25
+2023,1,Yes (special education),Male,146,BR_CENSUS_2023,25
+2023,9,Information unavailable,Female,3840,BR_CENSUS_2023,25
+2023,9,Information unavailable,Male,7534,BR_CENSUS_2023,25

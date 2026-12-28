@@ -1,0 +1,5 @@
+year,country,scope,female_count,total,source_id
+2023,Brazil,all_fields,89527,187826,BR_CENSUS_2023
+2023,Brazil,selected_sti_fields,18029,52432,BR_CENSUS_2023
+2023,Germany,all_fields,7857,26855,DE_PERSONNEL_2023_12
+2023,Germany,selected_sti_fields,1310,7606,DE_PERSONNEL_2023_12

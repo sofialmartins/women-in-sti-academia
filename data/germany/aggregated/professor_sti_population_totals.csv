@@ -1,0 +1,5 @@
+year,institution_scope,scope,total_count,total_status,female_count,female_status,male_count,male_status,source_id,source_file,source_table
+2023,Universities + pedagogical + theological higher education institutions,all_fields,26855,reported,7857,reported,18998,reported,DE_PERSONNEL_2023_12,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-12
+2023,Universities + pedagogical + theological higher education institutions,selected_sti_fields,7606,reported_selected_field_sum,1310,reported_selected_field_sum,6296,reported_selected_field_sum,DE_PERSONNEL_2023_12,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-12
+2025,Universities + pedagogical + theological higher education institutions,all_fields,26972,reported,8343,reported,18629,reported,DE_PERSONNEL_2025_12,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-12
+2025,Universities + pedagogical + theological higher education institutions,selected_sti_fields,7678,reported_selected_field_sum,1449,reported_selected_field_sum,6229,reported_selected_field_sum,DE_PERSONNEL_2025_12,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-12

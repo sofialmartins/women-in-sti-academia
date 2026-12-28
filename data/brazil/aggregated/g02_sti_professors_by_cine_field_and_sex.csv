@@ -1,0 +1,5 @@
+year,is_total,category,female_count,male_count,source_id
+2023,1,Total STI,18029,34403,BR_CENSUS_2023
+2023,0,"Natural sciences, mathematics and statistics",5158,8294,BR_CENSUS_2023
+2023,0,Computing and ICT,3031,6567,BR_CENSUS_2023
+2023,0,"Engineering, manufacturing and construction",9840,19542,BR_CENSUS_2023

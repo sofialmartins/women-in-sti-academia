@@ -1,0 +1,41 @@
+year,institution_type_code,institution_type,sector,sector_level,enrollment_count,count_status,source_id,source_file,source_table,source_page
+2023,all,All higher education institutions,Total,all,9976782,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,all,All higher education institutions,Public sector,broad,2069130,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,all,All higher education institutions,Federal,detail,1327057,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,all,All higher education institutions,State,detail,664561,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,all,All higher education institutions,Municipal,detail,77512,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,all,All higher education institutions,Private sector,broad,7907652,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,all,All higher education institutions,For-profit private,detail,6163089,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,all,All higher education institutions,Non-profit private,detail,1744563,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,1,Universities,Total,all,5296486,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,1,Universities,Public sector,broad,1700191,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,1,Universities,Federal,detail,1079727,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,1,Universities,State,detail,582517,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,1,Universities,Municipal,detail,37947,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,1,Universities,Private sector,broad,3596295,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,1,Universities,For-profit private,detail,2750669,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,1,Universities,Non-profit private,detail,845626,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,2,University centers,Total,all,3303733,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,2,University centers,Public sector,broad,16476,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,2,University centers,Federal,detail,2381,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,2,University centers,State,detail,431,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,2,University centers,Municipal,detail,13664,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,2,University centers,Private sector,broad,3287257,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,2,University centers,For-profit private,detail,2682470,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,2,University centers,Non-profit private,detail,604787,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,3,Colleges,Total,all,1136112,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,3,Colleges,Public sector,broad,112012,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,3,Colleges,Federal,detail,4498,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,3,Colleges,State,detail,81613,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,3,Colleges,Municipal,detail,25901,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,3,Colleges,Private sector,broad,1024100,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,3,Colleges,For-profit private,detail,729950,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,3,Colleges,Non-profit private,detail,294150,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,4_5,Federal Institutes and CEFETs,Total,all,240451,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,4_5,Federal Institutes and CEFETs,Public sector,broad,240451,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,4_5,Federal Institutes and CEFETs,Federal,detail,240451,reported,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,4_5,Federal Institutes and CEFETs,State,detail,,not_applicable,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,4_5,Federal Institutes and CEFETs,Municipal,detail,,not_applicable,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,4_5,Federal Institutes and CEFETs,Private sector,broad,,not_applicable,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,4_5,Federal Institutes and CEFETs,For-profit private,detail,,not_applicable,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23
+2023,4_5,Federal Institutes and CEFETs,Non-profit private,detail,,not_applicable,BR_CENSUS_REPORT_2023,resumo_tecnico_do_censo_da_educacao_superior_2023.pdf,13,23

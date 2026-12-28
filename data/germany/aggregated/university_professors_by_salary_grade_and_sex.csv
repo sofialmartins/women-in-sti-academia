@@ -1,0 +1,17 @@
+year,institution_type,salary_grade,designation_de,total_count,total_status,female_count,female_status,male_count,male_status,source_id,source_file,source_table
+2023,Universities,C4,C4 und entspr. Besoldungsgruppen,1645,reported,187,reported,1458,reported,DE_PERSONNEL_2023_05,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-05
+2023,Universities,C3,C3 und entspr. Besoldungsgruppen,1031,reported,214,reported,817,reported,DE_PERSONNEL_2023_05,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-05
+2023,Universities,C2 - permanent,C2 und entspr. Besoldungsgruppen - auf Dauer,1219,reported,270,reported,949,reported,DE_PERSONNEL_2023_05,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-05
+2023,Universities,C2 - temporary,C2 und entspr. Besoldungsgruppen - auf Zeit,554,reported,183,reported,371,reported,DE_PERSONNEL_2023_05,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-05
+2023,Universities,W3,W3,13049,reported,3388,reported,9661,reported,DE_PERSONNEL_2023_05,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-05
+2023,Universities,W2,W2,6700,reported,2403,reported,4297,reported,DE_PERSONNEL_2023_05,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-05
+2023,Universities,Junior professors,Juniorprofessoren,1810,reported,884,reported,926,reported,DE_PERSONNEL_2023_05,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-05
+2023,Universities,Visiting professors,Gastprofessoren (hauptberuflich),317,reported,114,reported,203,reported,DE_PERSONNEL_2023_05,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-05
+2025,Universities,C4,C4 und entspr. Besoldungsgruppen,1136,reported,137,reported,999,reported,DE_PERSONNEL_2025_05,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-05
+2025,Universities,C3,C3 und entspr. Besoldungsgruppen,726,reported,156,reported,570,reported,DE_PERSONNEL_2025_05,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-05
+2025,Universities,C2 - permanent,C2 und entspr. Besoldungsgruppen - auf Dauer -,1326,reported,302,reported,1024,reported,DE_PERSONNEL_2025_05,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-05
+2025,Universities,C2 - temporary,C2 und entspr. Besoldungsgruppen - auf Zeit -,474,reported,183,reported,291,reported,DE_PERSONNEL_2025_05,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-05
+2025,Universities,W3,W3,13774,reported,3783,reported,9991,reported,DE_PERSONNEL_2025_05,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-05
+2025,Universities,W2,W2,7088,reported,2636,reported,4452,reported,DE_PERSONNEL_2025_05,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-05
+2025,Universities,Junior professors,Juniorprofessoren,1589,reported,794,reported,795,reported,DE_PERSONNEL_2025_05,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-05
+2025,Universities,Visiting professors,Gastprofessoren (hauptberuflich),336,reported,142,reported,194,reported,DE_PERSONNEL_2025_05,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-05

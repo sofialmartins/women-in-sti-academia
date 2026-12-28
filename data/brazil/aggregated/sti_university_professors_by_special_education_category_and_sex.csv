@@ -1,0 +1,8 @@
+year,category_code,special_education_category,sex,professor_count,source_id,source_query
+2023,1,Disability only,Female,81,BR_CENSUS_2023,26
+2023,1,Disability only,Male,139,BR_CENSUS_2023,26
+2023,2,TGD/ASD only,Female,4,BR_CENSUS_2023,26
+2023,2,TGD/ASD only,Male,3,BR_CENSUS_2023,26
+2023,3,Giftedness only,Female,4,BR_CENSUS_2023,26
+2023,3,Giftedness only,Male,2,BR_CENSUS_2023,26
+2023,4,Overlapping conditions,Male,2,BR_CENSUS_2023,26

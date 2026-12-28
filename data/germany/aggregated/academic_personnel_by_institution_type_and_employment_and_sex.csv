@@ -1,0 +1,43 @@
+year,institution_type,employment,total_count,total_status,female_count,female_status,male_count,male_status,source_id,source_file,source_table
+2023,All higher education institutions,All employment,425751,reported,178330,reported,247421,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities,All employment,297219,reported,131011,reported,166208,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Pedagogical higher education institutions,All employment,2646,reported,1562,reported,1084,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Theological higher education institutions,All employment,507,reported,145,reported,362,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Art and music colleges,All employment,12281,reported,5325,reported,6956,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities of applied sciences,All employment,107155,reported,38395,reported,68760,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities of applied administrative sciences,All employment,5943,reported,1892,reported,4051,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,All higher education institutions,Principal employment,281588,reported,120393,reported,161195,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities,Principal employment,229242,reported,100986,reported,128256,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Pedagogical higher education institutions,Principal employment,1598,reported,975,reported,623,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Theological higher education institutions,Principal employment,273,reported,83,reported,190,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Art and music colleges,Principal employment,4639,reported,1974,reported,2665,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities of applied sciences,Principal employment,43097,reported,15420,reported,27677,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities of applied administrative sciences,Principal employment,2739,reported,955,reported,1784,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,All higher education institutions,Secondary employment,144163,reported,57937,reported,86226,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities,Secondary employment,67977,reported,30025,reported,37952,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Pedagogical higher education institutions,Secondary employment,1048,reported,587,reported,461,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Theological higher education institutions,Secondary employment,234,reported,62,reported,172,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Art and music colleges,Secondary employment,7642,reported,3351,reported,4291,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities of applied sciences,Secondary employment,64058,reported,22975,reported,41083,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2023,Universities of applied administrative sciences,Secondary employment,3204,reported,937,reported,2267,reported,DE_PERSONNEL_2023_09,statistischer-bericht-hochschulpersonal-2110440237005.xlsx,21341-09
+2025,All higher education institutions,All employment,420166,reported,179333,reported,240833,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities,All employment,294622,reported,132127,reported,162495,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Pedagogical higher education institutions,All employment,2670,reported,1599,reported,1071,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Theological higher education institutions,All employment,421,reported,126,reported,295,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Art and music colleges,All employment,11793,reported,5281,reported,6512,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities of applied sciences,All employment,104722,reported,38256,reported,66466,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities of applied administrative sciences,All employment,5938,reported,1944,reported,3994,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,All higher education institutions,Principal employment,284934,reported,124251,reported,160683,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities,Principal employment,231270,reported,103916,reported,127354,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Pedagogical higher education institutions,Principal employment,1588,reported,972,reported,616,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Theological higher education institutions,Principal employment,253,reported,81,reported,172,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Art and music colleges,Principal employment,4665,reported,2062,reported,2603,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities of applied sciences,Principal employment,44373,reported,16199,reported,28174,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities of applied administrative sciences,Principal employment,2785,reported,1021,reported,1764,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,All higher education institutions,Secondary employment,135232,reported,55082,reported,80150,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities,Secondary employment,63352,reported,28211,reported,35141,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Pedagogical higher education institutions,Secondary employment,1082,reported,627,reported,455,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Theological higher education institutions,Secondary employment,168,reported,45,reported,123,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Art and music colleges,Secondary employment,7128,reported,3219,reported,3909,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities of applied sciences,Secondary employment,60349,reported,22057,reported,38292,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09
+2025,Universities of applied administrative sciences,Secondary employment,3153,reported,923,reported,2230,reported,DE_PERSONNEL_2025_09,statistischer-bericht-hochschulpersonal-2110440257005.xlsx,21341-09

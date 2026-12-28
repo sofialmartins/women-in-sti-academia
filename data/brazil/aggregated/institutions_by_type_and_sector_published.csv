@@ -1,0 +1,11 @@
+year,institution_type_code,institution_type,sector,institution_count,count_status,source_id,source_file,source_location
+2023,all,All higher education institutions,Public sector,316,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,p. 9 text
+2023,all,All higher education institutions,Private sector,2264,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,p. 9 text
+2023,1,Universities,Public sector,116,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,"Table 1, p. 8"
+2023,1,Universities,Private sector,89,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,"Table 1, p. 8"
+2023,2,University centers,Public sector,9,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,"Table 1, p. 8"
+2023,2,University centers,Private sector,384,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,"Table 1, p. 8"
+2023,3,Colleges,Public sector,150,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,"Table 1, p. 8"
+2023,3,Colleges,Private sector,1791,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,"Table 1, p. 8"
+2023,4_5,Federal Institutes and CEFETs,Public sector,41,reported,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,"Table 1, p. 8"
+2023,4_5,Federal Institutes and CEFETs,Private sector,,not_applicable,BR_CENSUS_REPORT_2023,notas_estatisticas_censo_escolar_2023.pdf,"Table 1, p. 8"

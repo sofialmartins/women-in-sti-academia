@@ -1,0 +1,7 @@
+year,race_color_code,race_color,professor_count,source_id,source_query
+2023,0,Not declared,71472,BR_CENSUS_2023,23
+2023,1,White,225510,BR_CENSUS_2023,23
+2023,2,Black,11054,BR_CENSUS_2023,23
+2023,3,Brown,69226,BR_CENSUS_2023,23
+2023,4,Yellow,4079,BR_CENSUS_2023,23
+2023,5,Indigenous,775,BR_CENSUS_2023,23

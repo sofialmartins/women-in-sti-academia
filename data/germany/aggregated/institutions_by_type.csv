@@ -1,0 +1,22 @@
+winter_semester,institution_type_code,institution_type,is_total,institution_count,source_id,source_file,source_page
+2023/2024,all_institutions,All higher education institutions,1,428,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2023/2024,universities,Universities,0,109,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2023/2024,pedagogical,Pedagogical higher education institutions,0,6,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2023/2024,theological,Theological higher education institutions,0,16,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2023/2024,art_music,Art and music colleges,0,52,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2023/2024,applied_sciences,Universities of applied sciences,0,215,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2023/2024,applied_administrative_sciences,Universities of applied administrative sciences,0,30,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2024/2025,all_institutions,All higher education institutions,1,422,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2024/2025,universities,Universities,0,109,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2024/2025,pedagogical,Pedagogical higher education institutions,0,6,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2024/2025,theological,Theological higher education institutions,0,16,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2024/2025,art_music,Art and music colleges,0,52,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2024/2025,applied_sciences,Universities of applied sciences,0,209,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2024/2025,applied_administrative_sciences,Universities of applied administrative sciences,0,30,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2025/2026,all_institutions,All higher education institutions,1,421,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2025/2026,universities,Universities,0,112,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2025/2026,pedagogical,Pedagogical higher education institutions,0,6,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2025/2026,theological,Theological higher education institutions,0,15,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2025/2026,art_music,Art and music colleges,0,52,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2025/2026,applied_sciences,Universities of applied sciences,0,206,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1
+2025/2026,applied_administrative_sciences,Universities of applied administrative sciences,0,30,DE_INSTITUTIONS,destatis_higher_education_institutions_by_type.pdf,1

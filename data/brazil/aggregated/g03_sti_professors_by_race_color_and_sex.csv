@@ -1,0 +1,13 @@
+year,race_color,sex,count,source_id
+2023,Not declared,Female,3995,BR_CENSUS_2023
+2023,Not declared,Male,8211,BR_CENSUS_2023
+2023,White,Female,10716,BR_CENSUS_2023
+2023,White,Male,19431,BR_CENSUS_2023
+2023,Black,Female,451,BR_CENSUS_2023
+2023,Black,Male,923,BR_CENSUS_2023
+2023,Brown,Female,2569,BR_CENSUS_2023
+2023,Brown,Male,5267,BR_CENSUS_2023
+2023,Yellow,Female,266,BR_CENSUS_2023
+2023,Yellow,Male,473,BR_CENSUS_2023
+2023,Indigenous,Female,32,BR_CENSUS_2023
+2023,Indigenous,Male,98,BR_CENSUS_2023

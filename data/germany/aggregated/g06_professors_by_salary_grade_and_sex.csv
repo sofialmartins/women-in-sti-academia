@@ -1,0 +1,10 @@
+year,salary_group,is_total,category,female_count,male_count,source_id
+2023,Overall distribution,1,Total,7643,18682,DE_PERSONNEL_2023_05
+2023,Senior positions,0,C4,187,1458,DE_PERSONNEL_2023_05
+2023,Senior positions,0,W3,3388,9661,DE_PERSONNEL_2023_05
+2023,Intermediate positions,0,C3,214,817,DE_PERSONNEL_2023_05
+2023,Intermediate positions,0,W2,2403,4297,DE_PERSONNEL_2023_05
+2023,Junior positions,0,C2 - permanent,270,949,DE_PERSONNEL_2023_05
+2023,Junior positions,0,C2 - temporary,183,371,DE_PERSONNEL_2023_05
+2023,Junior positions,0,Junior professors,884,926,DE_PERSONNEL_2023_05
+2023,Other appointment categories,0,Visiting professors,114,203,DE_PERSONNEL_2023_05

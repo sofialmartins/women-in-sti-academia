@@ -1,0 +1,7 @@
+year,race_color,female_count,male_count,female_status,male_status,reference_total,source_id
+2023,White,63,94,reported,reported,235,BR_CENSUS_2023
+2023,Black,,3,not_returned,reported,235,BR_CENSUS_2023
+2023,Brown,13,27,reported,reported,235,BR_CENSUS_2023
+2023,Yellow,,4,not_returned,reported,235,BR_CENSUS_2023
+2023,Indigenous,,2,not_returned,reported,235,BR_CENSUS_2023
+2023,Not declared,12,16,reported,reported,235,BR_CENSUS_2023

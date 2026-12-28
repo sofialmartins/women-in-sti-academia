@@ -1,0 +1,4 @@
+year,is_total,category,female_count,male_count,source_id
+2023,0,Private sector,3872,7057,BR_CENSUS_2023
+2023,0,Public sector,14157,27346,BR_CENSUS_2023
+2023,1,Overall total,18029,34403,BR_CENSUS_2023
