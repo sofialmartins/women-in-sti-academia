@@ -1,0 +1,11 @@
+-- Query 05 | Count active university professors
+-- Source: Brazilian Higher Education Census 2023, Inep / SEDAP+.
+-- Original notebook order; query logic retained.
+
+SELECT
+    CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) AS TP_ORGANIZACAO_ACADEMICA,
+    COUNT(DISTINCT CPF_MASC) AS QTD_DOCENTES
+FROM `raw.SUP_DOCENTE_2023`
+WHERE CAST(TP_SITUACAO AS STRING) = '1'
+GROUP BY TP_ORGANIZACAO_ACADEMICA
+ORDER BY TP_ORGANIZACAO_ACADEMICA ASC;

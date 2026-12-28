@@ -1,0 +1,21 @@
+# Brazil and comparative context — published PDF data
+
+The original official publications supplied by the researcher are retained unchanged. The following CSVs are documented transcriptions. None replaces a SEDAP+ result or an existing figure dataset.
+
+| Output | Source / precise location | Content |
+| --- | --- | --- |
+| undergraduate_enrollments_by_institution_type_and_sector.csv | Inep (2024), Resumo técnico do Censo da Educação Superior 2023, Table 13, printed p. 23 (PDF page 25); cross-check: Notas estatísticas, Table 2, printed p. 9 | All 2023 undergraduate enrollment counts by academic organization and administrative category |
+| institutions_by_type_and_sector_published.csv | Inep (2024), Censo da Educação Superior 2023: notas estatísticas, Table 1, printed p. 8 (PDF page 10), and national sector totals on printed p. 9 | Published sector breakdown by organization type; distinct provenance from SEDAP+ |
+| rd_expenditure.csv | MCTI, Indicadores nacionais de ciência, tecnologia e inovação: 2025, Tables 7.1 (p. 135) and 7.2 (p. 137) | Brazil and Germany, 2000–2023, current US dollars in PPP billions and R&D expenditure as a percentage of GDP |
+
+The filename notas_estatisticas_censo_escolar_2023.pdf was retained as supplied, but its actual document title is Censo da Educação Superior 2023: notas estatísticas. The Inep figures were checked visually in the source tables. Both MCTI series were extracted from the corresponding national rows, with 24 annual values per country checked; the 2023 values match the research material exactly.
+
+## Verification and limitations
+
+- The undergraduate enrollment total is 9,976,782; university enrollments are 5,296,486 (53.09%, published rounded to 53.1%). The source counts enrollments at undergraduate level, not necessarily unique students and not directly equivalent to German all-level student counts.
+- The published enrollment table combines IFs and CEFETs in a single row. No split is inferred. 'n.a.' is preserved as a blank count with status not_applicable. The overall, broad-sector and detailed-sector rows overlap; do not add them together.
+- **Source difference and likely explanation:** the Inep statistical notes show 116 public universities and 89 private universities; the researcher's SEDAP+ Q11–12 exports show 113 public and 92 private. Both total 205. The source-specific results remain separate, with no adjustment or forced reconciliation. Q11 counts administrative codes 1–3 as public, and Q12 codes 4–7 as private. The researcher explicitly retains Q11–12 as the primary analysis. Inspection of the supplied public 2023 IES registration file found 69 universities with code 1, 41 with code 2, 3 with code 3, 23 with code 4, 66 with code 5, and 3 with code 7. No universities are coded 6, 8 or 9 in that file. The corresponding public dictionary labels code 7 Especial, and notes code 6 is historical (2009). Thus Q11–12 yield 113 and 92, while the official totals are arithmetically consistent with grouping the three Especial institutions with public institutions (116 and 89). This is evidence consistent with the difference, not an explicit statement by Inep of its grouping rule. The supplementary published CSV remains separate and is not used as the primary comparative dataset.
+- 2023 R&D values: Brazil 1.19% of GDP and USD 53.4 billion current PPP; Germany 3.11% of GDP and USD 179.0 billion current PPP. The additional 2000–2023 series is exploratory context, not a new research finding. Current PPP values are not constant-price real expenditure. These indicators cannot establish a causal effect on gender representation.
+- MCTI source attribution for both tables: OECD, Main Science and Technology Indicators, March 2025; Brazil: Coordenação-Geral de Indicadores de Ciência e Tecnologia, MCTI. Cite the MCTI 2025 publication and source tables. Both Inep publications permit reproduction with attribution.
+- The source PDF for MCTI is kept directly under data/comparative alongside the shared analytical CSVs, following the researcher’s chosen flat structure. The two Inep publications remain in data/brazil/source alongside, not inside, sedap+_csv.
+- The Brazil and comparative inventories have been updated to reflect the confirmed published values and institution-sector difference. The primary SEDAP+ figures have not been changed.

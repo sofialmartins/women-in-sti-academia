@@ -1,0 +1,18 @@
+-- Query 07 | Count higher education institutions by type
+-- Source: Brazilian Higher Education Census 2023, Inep / SEDAP+.
+-- Original notebook order; query logic retained.
+
+SELECT
+    CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) AS COD_ORG_ACADEMICA,
+    CASE
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '1' THEN 'Universidade'
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '2' THEN 'Centro Universitário'
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '3' THEN 'Faculdade'
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '4' THEN 'Instituto Federal (IF)'
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '5' THEN 'CEFET'
+        ELSE 'Outro/Não informado'
+    END AS NO_ORGANIZACAO_ACADEMICA,
+    COUNT(DISTINCT CO_IES) AS QTD_INSTITUICOES
+FROM `raw.SUP_IES_2023`
+GROUP BY TP_ORGANIZACAO_ACADEMICA
+ORDER BY TP_ORGANIZACAO_ACADEMICA ASC;

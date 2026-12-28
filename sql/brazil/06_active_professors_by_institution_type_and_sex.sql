@@ -1,0 +1,24 @@
+-- Query 06 | Count active professors by institution type and sex
+-- Source: Brazilian Higher Education Census 2023, Inep / SEDAP+.
+-- Original notebook order; query logic retained.
+
+SELECT
+    CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) AS COD_ORG_ACADEMICA,
+    CASE
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '1' THEN 'Universidade'
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '2' THEN 'Centro Universitário'
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '3' THEN 'Faculdade'
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '4' THEN 'Instituto Federal (IF)'
+        WHEN CAST(TP_ORGANIZACAO_ACADEMICA AS STRING) = '5' THEN 'CEFET'
+        ELSE 'Outro/Não informado'
+    END AS NO_ORGANIZACAO_ACADEMICA,
+    CASE
+        WHEN CAST(TP_SEXO AS STRING) = '1' THEN 'Feminino'
+        WHEN CAST(TP_SEXO AS STRING) = '2' THEN 'Masculino'
+        ELSE 'Não informado'
+    END AS NO_SEXO,
+    COUNT(DISTINCT CPF_MASC) AS QTD_DOCENTES
+FROM `raw.SUP_DOCENTE_2023`
+WHERE CAST(TP_SITUACAO AS STRING) = '1'
+GROUP BY TP_ORGANIZACAO_ACADEMICA, TP_SEXO
+ORDER BY TP_ORGANIZACAO_ACADEMICA ASC, NO_SEXO;
