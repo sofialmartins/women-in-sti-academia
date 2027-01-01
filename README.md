@@ -114,6 +114,13 @@ Generative artificial intelligence (ChatGPT, OpenAI) was used in the development
 
 The research design, selection and delimitation of data sources, methodological decisions and interpretation of the statistical results remain the responsibility of the author. AI-assisted checks complement, rather than replace, validation against official statistical sources and critical methodological assessment. The author retains responsibility for the accuracy, transparency and integrity of the repository.
 
+## Interactive Research Dashboard
+
+As a complementary research dissemination initiative, this project includes an interactive dashboard exploring gender inequalities in Science, Technology and Innovation across Brazilian and German higher education systems.
+
+- [Explore the interactive dashboard](https://datastudio.google.com/reporting/f6ba6d52-9e59-4550-bac1-2e9a3725957e)
+- [Dashboard repository and documentation](https://github.com/sofialmartins/women-in-sti-academia-lookerdashboard)
+
 ## Author
 
 **Sofia Martins**  
